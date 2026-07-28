@@ -6,12 +6,12 @@
 }
 
 @theme {
-
-    --color-primary: #00856F;
-    --color-black: #212529;
-    --color-paragraph: #495057;
-    --color-border: #DCE9E2;
-    --color-beige: #FFFAF1;
+	--color-secondary: #00156f;
+	--color-primary: #00856f;
+	--color-black: #212529;
+	--color-paragraph: #495057;
+	--color-border: #dce9e2;
+	--color-beige: #fffaf1;
 
 	--breakpoint-*: initial;
 	--breakpoint-sm: 40rem;
