@@ -1,19 +1,256 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html>
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Doctor Care</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <link rel="stylesheet" href="./css/style.css">
+
 </head>
 
 <body>
-    <nav>
-        <div class="container bg-primary text-beige">
-            text
+
+    <!-- Navbar Start -->
+    <nav class="bg-border py-4.5">
+        <div class="container">
+            <div class="flex justify-between gap-4 items-center">
+                <a>
+                    <img src="./images/logo-black.png" alt="Logo">
+                </a>
+                <ul class="hidden md:flex items-center gap-6">
+                    <li class="active"><a class="text-primary hover:text-primary" href="#">Início</a></li>
+                    <li><a class="text-primary hover:text-primary" href="#">Sobre</a></li>
+                    <li><a class="text-primary hover:text-primary" href="#">Serviços</a></li>
+                    <li><a class="text-primary hover:text-primary" href="#">Depoimentos</a></li>
+                </ul>
+                <a href="#" class="btn-outline hidden md:inline-block">Agendar consulta</a>
+                <button class="p-3 cursor-pointer md:hidden">
+                    <img src="./images/bars.png" alt="bars">
+                </button>
+            </div>
         </div>
     </nav>
+    <!-- Navbar End -->
+
+    <!-- Banner Section Start -->
+    <section class="bg-border pb-[250px] md:pb-[55px]">
+        <div class="container">
+            <div class="grid md:grid-cols-2 lg:grid-cols-[7fr_5fr] gap-15 md:gap-4">
+                <div class="pt-19.5 text-center md:text-left">
+                    <h4 class="uppercase font-bold leading-normal pb-4">BOAS-VINDAS A DOCTORCARE 👋</h4>
+                    <h1 class="pb-6">Assistência médica simplificada para todos</h1>
+                    <p class="pb-8">Os médicos da DoctorCare vão além dos sintomas para tratar a causa raiz de sua
+                        doença e
+                        proporcionar uma cura a longo prazo.</p>
+                    <a href="#" class="btn">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M13.8337 11.6667C13.667 11.5833 12.5837 11.0833 12.417 11C12.2503 10.9167 12.0837 10.9167 11.917 11.0833C11.7503 11.25 11.417 11.75 11.2503 11.9167C11.167 12.0833 11.0003 12.0833 10.8337 12C10.2503 11.75 9.66699 11.4167 9.16699 11C8.75033 10.5833 8.33366 10.0833 8.00033 9.58334C7.91699 9.41668 8.00033 9.25001 8.08366 9.16668C8.16699 9.08334 8.25033 8.91668 8.41699 8.83334C8.50033 8.75001 8.58366 8.58334 8.58366 8.50001C8.66699 8.41668 8.66699 8.25001 8.58366 8.16668C8.50033 8.08334 8.08366 7.08334 7.91699 6.66668C7.83366 6.08334 7.66699 6.08334 7.50033 6.08334C7.41699 6.08334 7.25033 6.08334 7.08366 6.08334C6.91699 6.08334 6.66699 6.25001 6.58366 6.33334C6.08366 6.83334 5.83366 7.41668 5.83366 8.08334C5.91699 8.83334 6.16699 9.58334 6.66699 10.25C7.58366 11.5833 8.75033 12.6667 10.167 13.3333C10.5837 13.5 10.917 13.6667 11.3337 13.75C11.7503 13.9167 12.167 13.9167 12.667 13.8333C13.2503 13.75 13.7503 13.3333 14.0837 12.8333C14.2503 12.5 14.2503 12.1667 14.167 11.8333C14.167 11.8333 14.0003 11.75 13.8337 11.6667ZM15.917 4.08334C12.667 0.833344 7.41699 0.833344 4.16699 4.08334C1.50033 6.75001 1.00033 10.8333 2.83366 14.0833L1.66699 18.3333L6.08366 17.1667C7.33366 17.8333 8.66699 18.1667 10.0003 18.1667C14.5837 18.1667 18.2503 14.5 18.2503 9.91668C18.3337 7.75001 17.417 5.66668 15.917 4.08334ZM13.667 15.75C12.5837 16.4167 11.3337 16.8333 10.0003 16.8333C8.75033 16.8333 7.58366 16.5 6.50033 15.9167L6.25033 15.75L3.66699 16.4167L4.33366 13.9167L4.16699 13.6667C2.16699 10.3333 3.16699 6.16668 6.41699 4.08334C9.66699 2.00001 13.8337 3.08334 15.8337 6.25001C17.8337 9.50001 16.917 13.75 13.667 15.75Z"
+                                fill="white" />
+                        </svg>
+
+                        Agende sua consulta
+                    </a>
+                </div>
+                <div class="px-10 md:pr-10">
+                    <img class="w-full" src="./images/banner.png" alt="image">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Banner Section End -->
+
+    <section>
+        <div class="container">
+            <div
+                class="flex flex-col md:flex-row gap-15 md:gap-0 bg-[#FFFAF1] rounded-md p-10 md:py-14 md:px-30 md:-mt-[55px] -mt-[250px]">
+                <div class="text-center flex flex-col gap-1 md:pr-25">
+                    <strong class="text-heading text-[48px] font-bold leading-[1.3]">+3.500</strong>
+                    <span class="text-primary text-base font-normal leading-normal">Pacientes atendidos</span>
+                </div>
+                <div class="text-center flex flex-col gap-1 md:px-25 md:border-x border-x-primary">
+                    <strong class="text-heading text-[48px] font-bold leading-[1.3]">+3.500</strong>
+                    <span class="text-primary text-base font-normal leading-normal">Pacientes atendidos</span>
+                </div>
+                <div class="text-center flex flex-col gap-1 md:pl-25">
+                    <strong class="text-heading text-[48px] font-bold leading-[1.3]">+3.500</strong>
+                    <span class="text-primary text-base font-normal leading-normal">Pacientes atendidos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="my-20 md:py-40">
+        <div class="container">
+            <div class="text-center max-w-125 mx-auto">
+                <h4>SERVIÇOS</h4>
+                <h2>Como podemos ajudá-lo a se sentir melhor?</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-16 items-start">
+                <div class="bg-white border border-border rounded-md p-6 space-y-4">
+                    <div>
+                        <img src="./images/circle-check.svg" alt="icon">
+                    </div>
+                    <div class="space-y-4">
+                        <h3>Problemas digestivos</h3>
+                        <p class="line-clamp-3">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet
+                            sint. Velit officia
+                            consequat duis enim. met minim mollit non deserunt ullamco est sit aliqua dolor do amet
+                            sint. Velit officia
+                            consequat duis enim.</p>
+                    </div>
+                </div>
+                <div class="bg-white border border-border rounded-md p-6 space-y-4">
+                    <div>
+                        <img src="./images/circle-check.svg" alt="icon">
+                    </div>
+                    <div class="space-y-4">
+                        <h3>Problemas digestivos</h3>
+                        <p class="line-clamp-3">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet
+                            sint. Velit officia
+                            consequat duis enim.</p>
+                    </div>
+                </div>
+                <div class="bg-white border border-border rounded-md p-6 space-y-4">
+                    <div>
+                        <img src="./images/circle-check.svg" alt="icon">
+                    </div>
+                    <div class="space-y-4">
+                        <h3>Problemas digestivos</h3>
+                        <p class="line-clamp-3">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet
+                            sint. Velit officia
+                            consequat duis enim.</p>
+                    </div>
+                </div>
+                <div class="bg-white border border-border rounded-md p-6 space-y-4">
+                    <div>
+                        <img src="./images/circle-check.svg" alt="icon">
+                    </div>
+                    <div class="space-y-4">
+                        <h3>Problemas digestivos</h3>
+                        <p class="line-clamp-3">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet
+                            sint. Velit officia
+                            consequat duis enim.</p>
+                    </div>
+                </div>
+                <div class="bg-white border border-border rounded-md p-6 space-y-4 flex flex-col justify-between">
+                    <div>
+                        <img src="./images/circle-check.svg" alt="icon">
+                    </div>
+                    <div class="space-y-4">
+                        <h3>Problemas digestivos</h3>
+                        <p class="line-clamp-3">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet
+                            sint. Velit officia
+                            consequat duis enim.</p>
+                    </div>
+                </div>
+                <div class="bg-white border border-border rounded-md p-6 space-y-4 flex flex-col justify-between">
+                    <div>
+                        <img src="./images/circle-check.svg" alt="icon">
+                    </div>
+                    <div class="space-y-4">
+                        <h3>Problemas digestivos</h3>
+                        <p class="line-clamp-3">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptate
+                            laborum saepe
+                            praesentium recusandae quam! Quibusdam et unde aliquid tenetur eligendi fugit quo a dolores
+                            amet excepturi sint, minus maxime assumenda ea facere quasi. Cupiditate, aut doloribus
+                            nostrum enim tempore vel debitis dolores repellendus ullam dignissimos autem reiciendis
+                            aliquid iste sunt dolore rerum aliquam perferendis blanditiis itaque voluptates officia
+                            facere! Provident minima, ut fugit nesciunt error, distinctio sequi fuga asperiores ea
+                            laboriosam consequuntur dolorem, quae eligendi odio quaerat aliquid quam? Natus aut
+                            quibusdam, dolore ratione quae excepturi molestias voluptatum? Aperiam provident, aliquid
+                            explicabo nisi maxime cumque illum recusandae nostrum! Ab, eos!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-25 md:py-40 bg-beige">
+        <div class="container">
+            <div class="grid md:grid-cols-2 lg:grid-cols-[5fr_6fr] items-center gap-6 md:gap-[67px]">
+                <div class="order-2 md:order-1">
+                    <img src="./images/service.png" alt="image">
+                </div>
+                <div class="order-1 md:order-2">
+                    <h4>SOBRE NÓS</h4>
+                    <h2 class="pt-2.5 pb-6">Entenda quem somos e por que existimos</h2>
+                    <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat
+                        duis enim. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit
+                        officia consequat duis enim. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet
+                        sint. Velit officia consequat duis enim. Amet minim mollit non deserunt ullamco est sit aliqua
+                        dolor do amet sint. Velit officia consequat duis enim. Amet minim mollit non deserunt ullamco
+                        est sit aliqua dolor do amet sint.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-25 md:py-40 ">
+        <div class="container">
+            <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-10 md:gap-0">
+                <div class="md:pr-35">
+                    <h2>Entre em contato com a gente!</h2>
+                    <ul class="py-10 space-y-4">
+                        <li class="flex items-center gap-2 text-paragraph">
+                            <img src="./images/map-pin 1 (1).png" alt="icon">
+                            R. Amauri Souza, 346
+                        </li>
+                        <li class="flex items-center gap-2 text-paragraph">
+                            <img src="./images/mail 1 (1).png" alt="icon">
+                            contato@doctorcare.com
+                        </li>
+                    </ul>
+                    <a href="#" class="btn">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M13.8337 11.6667C13.667 11.5833 12.5837 11.0833 12.417 11C12.2503 10.9167 12.0837 10.9167 11.917 11.0833C11.7503 11.25 11.417 11.75 11.2503 11.9167C11.167 12.0833 11.0003 12.0833 10.8337 12C10.2503 11.75 9.66699 11.4167 9.16699 11C8.75033 10.5833 8.33366 10.0833 8.00033 9.58334C7.91699 9.41668 8.00033 9.25001 8.08366 9.16668C8.16699 9.08334 8.25033 8.91668 8.41699 8.83334C8.50033 8.75001 8.58366 8.58334 8.58366 8.50001C8.66699 8.41668 8.66699 8.25001 8.58366 8.16668C8.50033 8.08334 8.08366 7.08334 7.91699 6.66668C7.83366 6.08334 7.66699 6.08334 7.50033 6.08334C7.41699 6.08334 7.25033 6.08334 7.08366 6.08334C6.91699 6.08334 6.66699 6.25001 6.58366 6.33334C6.08366 6.83334 5.83366 7.41668 5.83366 8.08334C5.91699 8.83334 6.16699 9.58334 6.66699 10.25C7.58366 11.5833 8.75033 12.6667 10.167 13.3333C10.5837 13.5 10.917 13.6667 11.3337 13.75C11.7503 13.9167 12.167 13.9167 12.667 13.8333C13.2503 13.75 13.7503 13.3333 14.0837 12.8333C14.2503 12.5 14.2503 12.1667 14.167 11.8333C14.167 11.8333 14.0003 11.75 13.8337 11.6667ZM15.917 4.08334C12.667 0.833344 7.41699 0.833344 4.16699 4.08334C1.50033 6.75001 1.00033 10.8333 2.83366 14.0833L1.66699 18.3333L6.08366 17.1667C7.33366 17.8333 8.66699 18.1667 10.0003 18.1667C14.5837 18.1667 18.2503 14.5 18.2503 9.91668C18.3337 7.75001 17.417 5.66668 15.917 4.08334ZM13.667 15.75C12.5837 16.4167 11.3337 16.8333 10.0003 16.8333C8.75033 16.8333 7.58366 16.5 6.50033 15.9167L6.25033 15.75L3.66699 16.4167L4.33366 13.9167L4.16699 13.6667C2.16699 10.3333 3.16699 6.16668 6.41699 4.08334C9.66699 2.00001 13.8337 3.08334 15.8337 6.25001C17.8337 9.50001 16.917 13.75 13.667 15.75Z"
+                                fill="white" />
+                        </svg>
+
+                        Agende sua consulta
+                    </a>
+
+                </div>
+                <div>
+                    <img src="./images/contact.png" alt="image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Start -->
+
+    <footer class="py-15 md:py-20 bg-primary">
+        <div class="container">
+            <div class="flex flex-col md:flex-row justify-between md:items-center gap-8 md:gap-0">
+                <div>
+                    <a href="index.html">
+                        <img src="./images/LOGO (7).png" alt="logo">
+                    </a>
+                    <p class="pb-4 pt-6 text-beige">©2022 - DoctorCare.</p>
+                    <p class="text-beige">Todos os direitos reservados.</p>
+                </div>
+
+                <ul class="flex items-center gap-10 md:justify-end">
+                    <li>
+                        <a href="https://instagram.com"><img src="./images/instagram 1.svg" alt="instagram"></a>
+                    </li>
+                    <li>
+                        <a href="https://facebook.com"><img src="./images/facebook 1.svg" alt="facebook"></a>
+                    </li>
+                    <li>
+                        <a href="https://youtube.com"><img src="./images/youtube 1 (1).svg" alt="youtube"></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer End -->
+
+
 </body>
 
 </html>
