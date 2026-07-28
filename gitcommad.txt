@@ -1,0 +1,20 @@
+STEP: 1
+git init
+git add .
+git commit -m "Initial commit"
+git brach -M main  (change master to main default branch)
+git remote add origin <remote-repository-URL>
+git push -u origin master
+
+// Every day workflow
+git add .
+git commit -m "Commit message"
+git push origin banch-name
+
+
+STEP: 2 (optinal - create a new branch) 
+git branch "new-branch-name"
+git checkout "new-branch-name" OR git switch "new-branch-name"
+git add .
+git commit -m "Commit message for new branch"
+git push origin "new-branch-name"
