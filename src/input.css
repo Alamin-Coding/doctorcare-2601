@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@utility container {
+	margin-inline: auto;
+	padding-inline: 1rem;
+}
+
+@theme {
+
+    --color-primary: #00856F;
+    --color-black: #212529;
+    --color-paragraph: #495057;
+    --color-border: #DCE9E2;
+    --color-beige: #FFFAF1;
+
+	--breakpoint-*: initial;
+	--breakpoint-sm: 40rem;
+	--breakpoint-md: 48rem;
+	--breakpoint-lg: 60rem;
+	--breakpoint-xl: 72rem;
+}
