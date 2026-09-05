@@ -19,3 +19,21 @@
 	--breakpoint-lg: 60rem;
 	--breakpoint-xl: 72rem;
 }
+
+.small_menu {
+	position: fixed;
+	top: 0;
+	left: -105%;
+	opacity: 0;
+	visibility: hidden;
+	transition: all linear 0.3s;
+	z-index: 1000;
+	width: 70vw;
+}
+
+.small_menu.show {
+	left: 0;
+	z-index: 1000;
+	opacity: 1;
+	visibility: visible;
+}

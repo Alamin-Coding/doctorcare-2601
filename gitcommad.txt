@@ -2,7 +2,7 @@ STEP: 1
 git init
 git add .
 git commit -m "Initial commit"
-git brach -M main  (change master to main default branch)
+git brach -M main 
 git remote add origin <remote-repository-URL>
 git push -u origin master
 
